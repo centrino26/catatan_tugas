@@ -1,0 +1,43 @@
+# =====================================================================
+# GARIS BESAR:
+# pubspec.yaml = file KONFIGURASI project Flutter. Isinya identitas
+# aplikasi, versi Dart yang dipakai, dan daftar package (library).
+# =====================================================================
+
+# [INTI]   Nama project.
+# [DETAIL] Dipakai sebagai nama package Dart. Harus huruf kecil + garis bawah.
+# [SYNTAX] Format YAML -> kunci: nilai
+name: catatan_tugas
+
+# [INTI]   Deskripsi singkat aplikasi.
+description: Aplikasi Catatan Tugas sederhana untuk tugas besar Flutter.
+
+# [INTI]   Mencegah project ter-upload ke pub.dev (tempat package publik).
+# [SYNTAX] 'none' = tidak dipublikasikan.
+publish_to: 'none'
+
+# [INTI]   Versi aplikasi.
+# [DETAIL] 1.0.0 = versi yang dilihat user, +1 = nomor build.
+version: 1.0.0+1
+
+# [INTI]   Batas versi Dart yang boleh dipakai.
+# [DETAIL] Minimal 3.0.0 dan di bawah 4.0.0 (Dart 3 mendukung null safety penuh).
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+# [INTI]   Package yang dibutuhkan aplikasi saat berjalan.
+# [DETAIL] Hanya butuh Flutter SDK, tidak ada package tambahan.
+dependencies:
+  flutter:
+    sdk: flutter
+
+# [INTI]   Package yang hanya dipakai saat pengembangan (testing & lint).
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # [INTI] Aturan penulisan kode yang rapi (memberi peringatan jika kurang rapi).
+  flutter_lints: ^3.0.0
+
+flutter:
+  # [INTI]   Mengaktifkan ikon Material (Icons.add, Icons.delete, dll).
+  uses-material-design: true
